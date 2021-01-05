@@ -15,4 +15,6 @@ When the user is entering in the details of there event they are required to fil
 
 I edited the main 'index.html' page to edit the title of the web page and also edited the favicon to suit the website.
 
+This app will run on 'http://localhost:4000/'. To run this app your open an integrated terminal for the server.js file. The 'npm start' will run this app. 
+
 All of the resources I used to develop the website I downloaded from 'www.pexels.com'.
